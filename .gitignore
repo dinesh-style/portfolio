@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Node / frontend
+node_modules/
+.env
+.env.*
+!.env.example
+coverage/
+.vite/
+*.log
+
+# OS / editor noise
+.DS_Store
